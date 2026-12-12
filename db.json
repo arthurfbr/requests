@@ -1,6 +1,25 @@
 {
   "users": [
-    {"id": "ar","name": "Arthur"},
-    {"id": "Is","name": "Isis"}
-  ]
+    {
+      "id": "ar",
+      "name": "Arthur"
+    },
+    {
+      "id": "Is",
+      "name": "Isis"
+    },
+    {
+      "id": "FkQxiWVU_pw",
+      "name": "antonio"
+    },
+    {
+      "id": "vuBAGRJYjiA",
+      "name": "antonio"
+    },
+    {
+      "id": "rmozKMfpgks",
+      "name": "Foo Bar"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
